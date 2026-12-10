@@ -257,6 +257,14 @@ footer a{color:var(--t60)}
 @media(max-width:560px){.brand{font-size:21px}.brand img{width:38px;height:38px}.nav-cta .lg{display:none}.lab i{display:none}.lab{font-size:9px;padding:6px 8px;bottom:10px}.dn{top:96px;transform:none;right:14px}.dn .track{height:46px}.scene-txt h1{font-size:46px}.kicker{letter-spacing:.3em;font-size:10.5px}.arrow{width:40px;height:40px}.handle::after{width:40px;height:40px}.cue{display:none}.scene-txt{bottom:6vh}.cards{grid-template-columns:1fr}.btn{padding:15px 22px;flex:1 1 100%;text-align:center}.tabs button{padding:12px 10px;font-size:10.5px;letter-spacing:.16em}}
 @media(prefers-reduced-motion:reduce){.layer.kb,.band .layer.b2{animation:none}.band .layer.b2{opacity:0}#veil{transition:none}.rv,.io{transition:none}html{scroll-behavior:auto}}
 .brand{display:inline-flex;align-items:center;white-space:nowrap}.brand img{width:46px;height:46px;margin:-10px 2px -10px -8px}
+/* light sections, matching the home page palette */
+.lt{--cream:#1A1A2E;--t70:rgba(26,26,46,.76);--t60:rgba(26,26,46,.66);--t40:rgba(26,26,46,.52);--t10:rgba(11,24,41,.11);--t05:rgba(11,24,41,.035);--gold:#97782B;--gold-h:#7f6422;--gold20:rgba(151,120,43,.4);background:#F5F0E8;color:var(--cream)}
+.lt.alt{background:#EDE7DA}.lt.wh{background:#fff}
+.lt .stage{--cream:#F5F0E8;--gold:#C5A55A;color:#F5F0E8;box-shadow:0 24px 60px rgba(11,24,41,.22)}
+.lt .fin-img{box-shadow:0 24px 60px rgba(11,24,41,.2)}
+.lt .card{background:#fff;box-shadow:0 10px 30px rgba(11,24,41,.05)}
+.lt .toggle button.on,.lt .chips button.on{background:var(--gold);color:#fff;border-color:var(--gold)}
+.lt .fact dd{color:var(--cream)}
 </style>
 </head>
 <body>
@@ -286,7 +294,7 @@ footer a{color:var(--t60)}
   </div>
 </section>
 
-<div class="stats"><div class="wrap">
+<div class="stats lt wh"><div class="wrap">
   <div class="stat"><div class="v" data-n="3">3</div><div class="l">Bedrooms</div></div>
   <div class="stat"><div class="v" data-n="2.5">2.5</div><div class="l">Baths</div></div>
   <div class="stat"><div class="v" data-n="1756">1,756</div><div class="l">Square feet</div></div>
@@ -294,7 +302,7 @@ footer a{color:var(--t60)}
   <div class="stat"><div class="v" data-n="2">2</div><div class="l">Car garage</div></div>
 </div></div>
 
-<section class="pad"><div class="wrap two">
+<section class="pad lt"><div class="wrap two">
   <div class="io">
     <div class="kicker">The Home</div>
     <h2 style="margin-top:16px">A 2023 townhome, <em>ready now</em></h2>
@@ -307,7 +315,7 @@ footer a{color:var(--t60)}
     <p class="listed">Listed by Edward Sanchez, Prenton Realty</p></aside>
 </div></section>
 
-<section class="pad tour" id="tour"><div class="wrap">
+<section class="pad tour lt wh" id="tour"><div class="wrap">
   <div class="tour-head io">
     <div><div class="kicker">The Walkthrough</div><h2 style="margin-top:16px">Room by room, <em>floor by floor</em></h2></div>
     <p>The home is vacant. Drag the gold handle to see each room empty and furnished, and switch to night where you see the option.</p>
@@ -335,7 +343,7 @@ footer a{color:var(--t60)}
   </div>
 </div></section>
 
-<section class="pad fin-sec"><div class="wrap two">
+<section class="pad fin-sec lt alt"><div class="wrap two">
   <div class="fin-img io"><img src="/photos/17215-longford-ln-tinley-park-kitchen-a-empty.jpg" alt="Kitchen with the overhead range hood, quartz counters and stainless steel appliances" loading="lazy"></div>
   <div class="io">
     <div class="kicker">Finishes and Technology</div>
@@ -359,7 +367,7 @@ footer a{color:var(--t60)}
   <div class="in io"><div class="kicker">Oak Ridge</div><h2>Skip the construction wait. <em>Move in now.</em></h2></div>
 </section>
 
-<section class="pad"><div class="wrap">
+<section class="pad lt"><div class="wrap">
   <div class="io"><div class="kicker">Why This Home</div><h2 style="margin-top:16px">What sets it <em>apart</em></h2></div>
   <div class="cards">
     <div class="card io"><span class="n">01</span><h3>Move in now</h3><p>The home was completed in 2023, so there is no build schedule to wait on.</p></div>
